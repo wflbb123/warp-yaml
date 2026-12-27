@@ -1,5 +1,5 @@
 name = "warp-yaml"
-main = "_worker.js"
+main = "entry.js"
 compatibility_date = "2025-09-01"
 compatibility_flags = ["nodejs_compat"]
 workers_dev = true
