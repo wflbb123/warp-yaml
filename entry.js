@@ -1,1 +1,1 @@
-export default { async fetch() { return new Response("ok"); } };
+import worker from "./_worker.js";export default worker;
